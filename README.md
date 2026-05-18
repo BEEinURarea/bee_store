@@ -10,7 +10,7 @@ ToneRef 是一个本地运行的 Chrome 插件，用于帮助用户在任意网�
 - 在本地图库中查看和搜索参考图
 
 安装步骤
-- 1.下载Tone-Ref-extension_beta.zip并解压
+- 1.下载Tone-Ref-extension_beta.zip并解压（mac用户下载tone-ref-extension_beta_MACOS.zip）
 - 2.打开chrome浏览器，在地址栏输入chrome:extensions
 - 3.在扩展程序页面，点击右上角“加载已解包扩展”（“加载未打包扩展”）
 - 4.选择解压后的Tone-Ref-extension_beta文件夹
